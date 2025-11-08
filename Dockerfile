@@ -7,7 +7,7 @@ WORKDIR /app
 COPY app/build/libs/app.jar /app/app.jar
 
 # Expose the port that your Java service listens on
-EXPOSE 9898
+EXPOSE 9810
 
 # Set the entry point for the container
 ENTRYPOINT ["java", "-jar", "/app/app.jar"]

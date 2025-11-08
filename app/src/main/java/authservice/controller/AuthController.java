@@ -33,7 +33,7 @@ public class AuthController
     @Autowired
     private UserDetailsServiceImpl userDetailsService;
 
-    @PostMapping("auth/v1/signup")
+    @PostMapping("/auth/v1/signup")
     public ResponseEntity SignUp(@RequestBody UserInfoDto userInfoDto){
         try{
             String userId = userDetailsService.signupUser(userInfoDto);
